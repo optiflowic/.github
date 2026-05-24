@@ -15,6 +15,18 @@ Optiflowic is an independently maintained open-source initiative focused on buil
 
 ## Projects
 
+### [kumolo](https://github.com/optiflowic/kumolo)
+
+A high-fidelity AWS emulator for local development and testing.
+
+> If it works on kumolo, it works on real AWS — and vice versa.
+
+Supports S3, DynamoDB, and STS with real AWS SDK v2 compatibility. Drop-in replacement — no code changes needed.
+
+```bash
+docker run -p 5566:5566 ghcr.io/optiflowic/kumolo:latest
+```
+
 ### [ghkit](https://github.com/optiflowic/ghkit)
 
 A CLI tool for installing GitHub repository templates — issue templates, PR templates, CODEOWNERS, and more.
